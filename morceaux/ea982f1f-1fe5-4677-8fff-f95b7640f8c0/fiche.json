@@ -27,8 +27,8 @@
     "transposition": 0,
     "tempo": 100,
     "mains": "deux",
-    "mode": "apprendre",
-    "difficulte": "intermediaire"
+    "mode": "defi",
+    "difficulte": "debutant1"
   },
   "creeLe": 1795281311603,
   "version": "Groupe complet",
@@ -49,5 +49,5 @@
       "meilleurScore": 6592
     }
   },
-  "modifieLe": 1795970146083
+  "modifieLe": 1795970154878
 }
