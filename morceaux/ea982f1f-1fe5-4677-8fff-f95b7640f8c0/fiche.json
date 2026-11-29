@@ -35,8 +35,8 @@
   "entrainement": {
     "1-10@intermediaire|tout|dechiffrer-jeu|deux": {
       "meilleur": 0.9625,
-      "essais": 8,
-      "meilleurScore": 8431
+      "essais": 9,
+      "meilleurScore": 8785
     },
     "29-36@intermediaire|tout|dechiffrer-jeu|deux": {
       "meilleur": 0.9230769230769231,
@@ -49,5 +49,5 @@
       "meilleurScore": 6592
     }
   },
-  "modifieLe": 1795970114757
+  "modifieLe": 1795970146083
 }
