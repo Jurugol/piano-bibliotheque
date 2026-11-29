@@ -47,10 +47,15 @@
       "meilleur": 0.953125,
       "essais": 1,
       "meilleurScore": 6592
+    },
+    "11-18@intermediaire|tout|dechiffrer-jeu|deux": {
+      "meilleur": 0.890625,
+      "essais": 1,
+      "meilleurScore": 3728
     }
   },
   "sectionsPretes": [
     "1-10@intermediaire#deux"
   ],
-  "modifieLe": 1795970168723
+  "modifieLe": 1795970228804
 }
