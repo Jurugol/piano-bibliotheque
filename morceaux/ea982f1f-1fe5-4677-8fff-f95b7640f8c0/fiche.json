@@ -24,7 +24,7 @@
   "sections": [],
   "doigtes": {},
   "reglages": {
-    "transposition": -2,
+    "transposition": 0,
     "tempo": 100,
     "mains": "deux",
     "mode": "apprendre",
@@ -49,5 +49,5 @@
       "meilleurScore": 6592
     }
   },
-  "modifieLe": 1795471391488
+  "modifieLe": 1795970114757
 }
