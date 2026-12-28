@@ -21,10 +21,11 @@
     "transposition": -2,
     "tempo": 100,
     "mains": "deux",
-    "mode": "attendre"
+    "mode": "apprendre",
+    "difficulte": "intermediaire"
   },
   "creeLe": 1792591396530,
   "historique": [],
   "genre": "Rock alternatif",
-  "modifieLe": 1795283310248
+  "modifieLe": 1798417707652
 }
