@@ -27,9 +27,11 @@
   "reglages": {
     "transposition": 0,
     "tempo": 100,
-    "mains": "deux"
+    "mains": "deux",
+    "mode": "apprendre",
+    "difficulte": "intermediaire"
   },
   "creeLe": 1792983653607,
   "genre": "Rock alternatif",
-  "modifieLe": 1795283310915
+  "modifieLe": 1798847338155
 }
