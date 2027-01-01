@@ -19,7 +19,7 @@
   "reglages": {
     "transposition": 0,
     "tempo": 100,
-    "mains": "gauche",
+    "mains": "deux",
     "mode": "apprendre",
     "difficulte": "intermediaire"
   },
@@ -43,5 +43,5 @@
   },
   "genre": "OST anime / jeu",
   "oeuvre": "Little Busters!",
-  "modifieLe": 1795283307543
+  "modifieLe": 1798847514398
 }
