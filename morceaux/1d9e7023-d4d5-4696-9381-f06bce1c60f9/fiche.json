@@ -37,10 +37,10 @@
   "creeLe": 1795283306772,
   "entrainement": {
     "1-8@intermediaire|tout|dechiffrer-jeu|deux": {
-      "meilleur": 0.725,
-      "essais": 1,
-      "meilleurScore": 2171
+      "meilleur": 0.825,
+      "essais": 2,
+      "meilleurScore": 2329
     }
   },
-  "modifieLe": 1798850127209
+  "modifieLe": 1798850157823
 }
