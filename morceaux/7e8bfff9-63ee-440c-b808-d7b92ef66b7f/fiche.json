@@ -56,6 +56,11 @@
       "meilleur": 0.9791666666666666,
       "essais": 7,
       "meilleurScore": 9280
+    },
+    "1-8@intermediaire|tout|dechiffrer-jeu|deux": {
+      "meilleur": 0.7384615384615385,
+      "essais": 1,
+      "meilleurScore": 3381
     }
   },
   "sectionsPretes": [
@@ -77,5 +82,5 @@
   },
   "genre": "Pop",
   "version": "Piano duo",
-  "modifieLe": 1798851042135
+  "modifieLe": 1798851512358
 }
