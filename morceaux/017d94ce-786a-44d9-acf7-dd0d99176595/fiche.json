@@ -31,12 +31,12 @@
   "entrainement": {
     "1-9@intermediaire|tout|dechiffrer-jeu|deux": {
       "meilleur": 0.9456521739130435,
-      "essais": 1,
-      "meilleurScore": 13701
+      "essais": 2,
+      "meilleurScore": 13772
     }
   },
   "sectionsPretes": [
     "1-9@intermediaire#deux"
   ],
-  "modifieLe": 1798851739973
+  "modifieLe": 1798851794646
 }
