@@ -22,7 +22,7 @@
     "transposition": -2,
     "tempo": 100,
     "mains": "deux",
-    "mode": "edition",
+    "mode": "apprendre",
     "difficulte": "intermediaire"
   },
   "creeLe": 1792983652946,
@@ -77,5 +77,5 @@
   },
   "genre": "Pop",
   "version": "Piano duo",
-  "modifieLe": 1795312230773
+  "modifieLe": 1798851042135
 }
