@@ -21,7 +21,7 @@
     "transposition": -2,
     "tempo": 100,
     "mains": "deux",
-    "mode": "apprendre",
+    "mode": "edition",
     "difficulte": "intermediaire"
   },
   "creeLe": 1795377310080,
@@ -32,5 +32,5 @@
       "meilleurScore": 761
     }
   },
-  "modifieLe": 1795381229024
+  "modifieLe": 1798850172332
 }
