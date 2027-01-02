@@ -23,8 +23,10 @@
   "reglages": {
     "transposition": 0,
     "tempo": 100,
-    "mains": "deux"
+    "mains": "deux",
+    "mode": "apprendre",
+    "difficulte": "intermediaire"
   },
   "creeLe": 1795281310264,
-  "modifieLe": 1795283308872
+  "modifieLe": 1798851665978
 }
