@@ -32,10 +32,10 @@
       "meilleurScore": 761
     },
     "23-40@intermediaire|tout|dechiffrer-jeu|deux": {
-      "meilleur": 0.6410256410256411,
-      "essais": 1,
-      "meilleurScore": 1177
+      "meilleur": 0.7948717948717948,
+      "essais": 2,
+      "meilleurScore": 1905
     }
   },
-  "modifieLe": 1798850634819
+  "modifieLe": 1798850742200
 }
