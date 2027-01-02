@@ -28,5 +28,15 @@
     "difficulte": "intermediaire"
   },
   "creeLe": 1795281310264,
-  "modifieLe": 1798851665978
+  "entrainement": {
+    "1-9@intermediaire|tout|dechiffrer-jeu|deux": {
+      "meilleur": 0.9456521739130435,
+      "essais": 1,
+      "meilleurScore": 13701
+    }
+  },
+  "sectionsPretes": [
+    "1-9@intermediaire#deux"
+  ],
+  "modifieLe": 1798851739973
 }
