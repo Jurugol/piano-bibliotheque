@@ -27,13 +27,13 @@
   "creeLe": 1795377269396,
   "entrainement": {
     "15-23@intermediaire|tout|dechiffrer-jeu|deux": {
-      "meilleur": 0.912621359223301,
-      "essais": 1,
-      "meilleurScore": 16544
+      "meilleur": 0.9424460431654677,
+      "essais": 2,
+      "meilleurScore": 27736
     }
   },
   "sectionsPretes": [
     "15-23@intermediaire#deux"
   ],
-  "modifieLe": 1798848946091
+  "modifieLe": 1798849061187
 }
